@@ -1,0 +1,1 @@
+We will document our meetings on this page. At least one meeting per week is required for full credit. Document meeting minutes and discussions.
