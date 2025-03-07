@@ -28,4 +28,13 @@ This Activity Functional Diagram represents the process of approving sellers and
 
 ##Sequence Diagrams <br />
 
+**Buyer Sequence Diagram: <br />**
+
+**Seller Sequence Diagram: <br />**
+
+**Admin Sequence Diagram: <br />**
+![Screenshot 2025-03-07 161327](https://github.com/user-attachments/assets/9309ab26-ad09-41af-8186-87b317cb9bc1)
+
+This represents the approval process for sellers and product listings in User Story 8. It shows how the admin interacts with the system to review and either approve or reject seller registration applications and product listings, with the system notifying the seller of the decision at the end of each scenario.
+
 ##Architectural design diagram <br />
