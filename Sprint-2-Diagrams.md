@@ -14,6 +14,15 @@ This use case diagram illustrates the admin's responsibilities within the system
 ## Class Diagrams <br />
 
 ##Activity functional diagrams <br />
+**Buyer Activity Functional Diagram: <br />**
+
+**Seller Activity Functional Diagram: <br />**
+
+
+**Admin Activity Functional Diagram: <br />**
+![Screenshot 2025-03-07 152922](https://github.com/user-attachments/assets/dfa9a629-3db3-4b0e-b579-a7f669e833e1)
+
+This Activity Functional Diagram represents the process of approving sellers and products by an admin. The admin logs into the system, receives a notification about a new seller or product request, reviews the application, and either approves or rejects it. If approved, the system notifies the seller and activates their account or product; otherwise, the system notifies the seller of the rejection.
 
 ##Activity/swimlane diagrams <br />
 
