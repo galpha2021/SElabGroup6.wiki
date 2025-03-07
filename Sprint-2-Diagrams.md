@@ -7,6 +7,9 @@ This use case diagram depicts the standard usage of the Buyer class. In particul
 **Seller User Case Diagram: <br />**
 
 **Admin User Case Diagram: <br />**
+![Screenshot 2025-03-07 145924](https://github.com/user-attachments/assets/312768d1-1d08-4fd2-960c-78d583cd1dfa)
+
+This use case diagram illustrates the admin's responsibilities within the system. The admin can manage users by approving, deleting, or updating their accounts, manage products by adding, updating, or deleting product listings, and manage transactions by approving accounts, payment orders, and updating order statuses.
 
 ## Class Diagrams <br />
 
