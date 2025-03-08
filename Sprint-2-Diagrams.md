@@ -18,7 +18,7 @@ This use case diagram illustrates the admin's responsibilities within the system
 ##Activity functional diagrams <br />
 **Buyer Activity Functional Diagram: <br />**
 ![image](https://github.com/user-attachments/assets/135205de-33d1-454c-a19e-0933c08e9263)
-This diagram illistrates the scenerio described in User Story 3 (ID: US 3). User Story 3 describes the checkout process and this show the fuctionality of the process will work when the Buyer checksout.
+This diagram illistrates the scenerio described in User Story 3 (ID: US 3). User Story 3 describes the checkout process and this show the fuctionality of the process will work when the Buyer checksout.<br />
 **Seller Activity Functional Diagram: <br />**
 
 
