@@ -6,6 +6,7 @@ This use case diagram depicts the standard usage of the Buyer class. In particul
 
 **Seller User Case Diagram: <br />**
 <img width="587" alt="Seller_Use_Case_Diagram_Pic" src="https://github.com/user-attachments/assets/328adf75-a2da-426d-8ca5-eae79cd4ebe8" />
+
 This Use Case Diagram shows how a Seller manages products, inventory, transactions, and account details on an e-commerce platform. The Database stores seller-related actions, while the Payment Service handles revenue payouts.
 
 **Admin User Case Diagram: <br />**
@@ -18,6 +19,7 @@ This use case diagram illustrates the admin's responsibilities within the system
 ##Activity functional diagrams <br />
 **Buyer Activity Functional Diagram: <br />**
 ![image](https://github.com/user-attachments/assets/135205de-33d1-454c-a19e-0933c08e9263)
+
 This diagram illistrates the scenerio described in User Story 3 (ID: US 3). User Story 3 describes the checkout process and this show the fuctionality of the process will work when the Buyer checksout.<br />
 **Seller Activity Functional Diagram: <br />**
 
