@@ -5,6 +5,8 @@
 This use case diagram depicts the standard usage of the Buyer class. In particular, it follows the buyer class from accessing the system to completing a purchase. Relations with external databases/services, including the item database, shopping cart database, and buyer user database are included. < br />
 
 **Seller User Case Diagram: <br />**
+<img width="587" alt="Seller_Use_Case_Diagram_Pic" src="https://github.com/user-attachments/assets/328adf75-a2da-426d-8ca5-eae79cd4ebe8" />
+This Use Case Diagram shows how a Seller manages products, inventory, transactions, and account details on an e-commerce platform. The Database stores seller-related actions, while the Payment Service handles revenue payouts.
 
 **Admin User Case Diagram: <br />**
 ![Screenshot 2025-03-07 145924](https://github.com/user-attachments/assets/312768d1-1d08-4fd2-960c-78d583cd1dfa)
@@ -15,7 +17,8 @@ This use case diagram illustrates the admin's responsibilities within the system
 
 ##Activity functional diagrams <br />
 **Buyer Activity Functional Diagram: <br />**
-
+![image](https://github.com/user-attachments/assets/135205de-33d1-454c-a19e-0933c08e9263)
+This diagram illistrates the scenerio described in User Story 3 (ID: US 3). User Story 3 describes the checkout process and this show the fuctionality of the process will work when the Buyer checksout.
 **Seller Activity Functional Diagram: <br />**
 
 
@@ -28,8 +31,9 @@ This Activity Functional Diagram represents the process of approving sellers and
 
 ##Sequence Diagrams <br />
 
-**Buyer Sequence Diagram: <br />**
-
+**Buyer Sequence Diagram: <br/>**
+<img width="392" alt="UserStory3_Sequence_Diagram" src="https://github.com/user-attachments/assets/e1c24b3c-8d40-467d-a68f-a27bc1cc10c7" />
+This diagram shows the process for Buyers to checkout on the E-commerece store. The diagram walks 2 theoredical scenerios, one where the Buyer does not have a saved shipping address or payment information. The other scenerio shows the process when the Buyer does have a valid Payment method and a shipping address saved. 
 **Seller Sequence Diagram: <br />**
 
 **Admin Sequence Diagram: <br />**
@@ -38,3 +42,6 @@ This Activity Functional Diagram represents the process of approving sellers and
 This represents the approval process for sellers and product listings in User Story 8. It shows how the admin interacts with the system to review and either approve or reject seller registration applications and product listings, with the system notifying the seller of the decision at the end of each scenario.
 
 ##Architectural design diagram <br />
+![image](https://github.com/user-attachments/assets/a5a0ae83-5de7-4bcd-874a-2fda03424f01)
+
+This Architecture diagram illistrates the flow of operation of the E-commerce store by showing how the infastructure will be laid out.
