@@ -17,7 +17,7 @@ This use case diagram illustrates the admin's responsibilities within the system
 ## Class Diagrams <br />
 
 ##Activity functional diagrams <br />
-**Buyer Activity Functional Diagram: <br />**
+**Buyer Activity Functional Diagram - User Story 3: <br />**
 ![image](https://github.com/user-attachments/assets/135205de-33d1-454c-a19e-0933c08e9263)
 
 This diagram illistrates the scenerio described in User Story 3 (ID: US 3). User Story 3 describes the checkout process and this show the fuctionality of the process will work when the Buyer checksout.<br />
@@ -29,9 +29,9 @@ This diagram illistrates the scenerio described in User Story 3 (ID: US 3). User
 
 This Activity Functional Diagram represents the process of approving sellers and products by an admin. The admin logs into the system, receives a notification about a new seller or product request, reviews the application, and either approves or rejects it. If approved, the system notifies the seller and activates their account or product; otherwise, the system notifies the seller of the rejection.
 
-##Activity/swimlane diagrams <br />
+## Activity/swimlane diagrams <br />
 
-##Sequence Diagrams <br />
+## Sequence Diagrams <br />
 
 **Buyer Sequence Diagram: <br/>**
 <img width="392" alt="UserStory3_Sequence_Diagram" src="https://github.com/user-attachments/assets/e1c24b3c-8d40-467d-a68f-a27bc1cc10c7" />
@@ -45,7 +45,7 @@ This diagram shows the process for Buyers to checkout on the E-commerece store. 
 
 This represents the approval process for sellers and product listings in User Story 8. It shows how the admin interacts with the system to review and either approve or reject seller registration applications and product listings, with the system notifying the seller of the decision at the end of each scenario.
 
-##Architectural design diagram <br />
+## Architectural design diagram <br />
 ![image](https://github.com/user-attachments/assets/a5a0ae83-5de7-4bcd-874a-2fda03424f01)
 
 This Architecture diagram illistrates the flow of operation of the E-commerce store by showing how the infastructure will be laid out.
