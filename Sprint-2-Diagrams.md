@@ -16,13 +16,16 @@ This use case diagram illustrates the admin's responsibilities within the system
 
 ## Class Diagrams <br />
 
-##Activity functional diagrams <br />
+## Activity functional diagrams <br />
 **Buyer Activity Functional Diagram - User Story 3: <br />**
 ![image](https://github.com/user-attachments/assets/135205de-33d1-454c-a19e-0933c08e9263)
 
 This diagram illistrates the scenerio described in User Story 3 (ID: US 3). User Story 3 describes the checkout process and this show the fuctionality of the process will work when the Buyer checksout.<br />
-**Seller Activity Functional Diagram: <br />**
 
+**Buyer Track Order Activity Functional Diagram - User Story 4: <br />**
+![User Story 4 Activity Functional Diagram](https://github.com/user-attachments/assets/a0a15468-d3a7-421b-8a4f-f94a88ad5403)
+
+This diagram capture the actions that would occur in the case that a buyer wanted to check their order history. The diagram shows how a user must be logged in to view their previous orders. 
 
 **Admin Activity Functional Diagram: <br />**
 ![Screenshot 2025-03-07 152922](https://github.com/user-attachments/assets/dfa9a629-3db3-4b0e-b579-a7f669e833e1)
@@ -31,6 +34,12 @@ This Activity Functional Diagram represents the process of approving sellers and
 
 ## Activity/swimlane diagrams <br />
 
+**Buyer Track Order Activity/Swimlane Diagram - User Story 4: <br />**
+
+![User Story 4 Swimlane Diagram](https://github.com/user-attachments/assets/80d99c4d-deca-4072-b7ed-f5fc86cec35c)
+
+This diagram displays which systems/user classes have control during the steps of a buyer attempting to track their order and view their order history. The diagram differentiates between three user classes/systems: the web page, and the user database (which stores information about the user). 
+
 ## Sequence Diagrams <br />
 
 **Buyer Sequence Diagram: <br/>**
@@ -38,7 +47,10 @@ This Activity Functional Diagram represents the process of approving sellers and
 
 This diagram shows the process for Buyers to checkout on the E-commerece store. The diagram walks 2 theoredical scenerios, one where the Buyer does not have a saved shipping address or payment information. The other scenerio shows the process when the Buyer does have a valid Payment method and a shipping address saved.
  
-**Seller Sequence Diagram: <br />**
+**Buyer Track Order State Diagram - User Story 4: <br />**
+![User Story 4 State Diagram](https://github.com/user-attachments/assets/54273c32-c72f-4097-b282-9667ce916bf2)
+
+This diagram shows the both the different states the system is in and the transfer between states that occur when a buyer attempts to track their order or view their previous orders. 
 
 **Admin Sequence Diagram: <br />**
 ![Screenshot 2025-03-07 161327](https://github.com/user-attachments/assets/9309ab26-ad09-41af-8186-87b317cb9bc1)
