@@ -1,3 +1,4 @@
+
 ## Use Case Diagrams for User Classes <br />
 **Buyer User Case Diagram: <br />**
 ![](https://private-user-images.githubusercontent.com/116605877/420457855-e5e13c82-fbb1-4bf3-a42d-d0c3dfc1bb51.PNG?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDEzNzMzNzUsIm5iZiI6MTc0MTM3MzA3NSwicGF0aCI6Ii8xMTY2MDU4NzcvNDIwNDU3ODU1LWU1ZTEzYzgyLWZiYjEtNGJmMy1hNDJkLWQwYzNkZmMxYmI1MS5QTkc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUwMzA3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MDMwN1QxODQ0MzVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wNmZhZGJiNTJjNDUwZmFhNGYzNmRmMzI4NGVkZjcxOWE0YjFiNmVhNWMwYTc3OWNkZTk4ZjU3NDAyOWRjMTI3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.P5sqPj4h6xV3dmKZ396kDkmjCqkdEQ9v6-uPglEFNIM)
@@ -73,3 +74,8 @@ This represents the approval process for sellers and product listings in User St
 ![image](https://github.com/user-attachments/assets/a5a0ae83-5de7-4bcd-874a-2fda03424f01)
 
 This Architecture diagram illistrates the flow of operation of the E-commerce store by showing how the infastructure will be laid out.
+
+## Component-level design diagram <br />
+![Component](https://github.com/user-attachments/assets/5845766e-0f5a-4dca-b319-d45f99a17ece)
+
+This component diagram represents the architecture of the e-commerce system, dividing it into frontend, backend, and database components. The frontend handles user interactions, the backend processes requests and manages product listings, while the database stores user, product, and cart data for efficient transaction management.
