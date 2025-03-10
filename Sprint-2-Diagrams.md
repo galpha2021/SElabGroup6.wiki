@@ -19,7 +19,7 @@ This use case diagram illustrates the admin's responsibilities within the system
 ## Activity functional diagrams <br />
 **Buyer Activity Functional Diagram - User Story 2: <br />**
 ![Activity diagram](https://github.com/user-attachments/assets/28f6b142-724c-483f-bff8-3197b3b0ea40)
-
+The activity diagram represents the "Add to Cart" process in an e-commerce system, where a buyer selects a product, and the system checks its availability. If the item is in stock, it is added to the cart and the summary is updated; otherwise, an out-of-stock message is displayed before the process ends.
 
 **Buyer Activity Functional Diagram - User Story 3: <br />**
 ![image](https://github.com/user-attachments/assets/135205de-33d1-454c-a19e-0933c08e9263)
