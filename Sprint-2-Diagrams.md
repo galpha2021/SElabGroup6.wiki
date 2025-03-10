@@ -17,6 +17,10 @@ This use case diagram illustrates the admin's responsibilities within the system
 ## Class Diagrams <br />
 
 ## Activity functional diagrams <br />
+**Buyer Activity Functional Diagram - User Story 2: <br />**
+![Activity diagram](https://github.com/user-attachments/assets/28f6b142-724c-483f-bff8-3197b3b0ea40)
+
+
 **Buyer Activity Functional Diagram - User Story 3: <br />**
 ![image](https://github.com/user-attachments/assets/135205de-33d1-454c-a19e-0933c08e9263)
 
