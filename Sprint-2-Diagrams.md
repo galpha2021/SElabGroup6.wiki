@@ -39,15 +39,7 @@ This diagram capture the actions that would occur in the case that a buyer wante
 
 This Activity Functional Diagram represents the process of approving sellers and products by an admin. The admin logs into the system, receives a notification about a new seller or product request, reviews the application, and either approves or rejects it. If approved, the system notifies the seller and activates their account or product; otherwise, the system notifies the seller of the rejection.
 
-## Activity/swimlane diagrams <br />
-
-**Buyer Track Order Activity/Swimlane Diagram - User Story 4: <br />**
-
-![User Story 4 Swimlane Diagram](https://github.com/user-attachments/assets/80d99c4d-deca-4072-b7ed-f5fc86cec35c)
-
-This diagram displays which systems/user classes have control during the steps of a buyer attempting to track their order and view their order history. The diagram differentiates between three user classes/systems: the web page, and the user database (which stores information about the user). 
-
-## Sequence Diagrams <br />
+## Sequence Diagrams + Activity/swimlane diagrams<br />
  
 **Buyer Sequence Diagram - User Story 2: <br/>**
 ![Sequence diagram](https://github.com/user-attachments/assets/d2b6c8fa-75e2-42d0-bd02-dbe382190284)
@@ -58,7 +50,15 @@ This is a sequence diagram that illustrates the process of adding items to a car
 <img width="392" alt="UserStory3_Sequence_Diagram" src="https://github.com/user-attachments/assets/e1c24b3c-8d40-467d-a68f-a27bc1cc10c7" />
 
 This diagram shows the process for Buyers to checkout on the E-commerece store. The diagram walks 2 theoredical scenerios, one where the Buyer does not have a saved shipping address or payment information. The other scenerio shows the process when the Buyer does have a valid Payment method and a shipping address saved.
- 
+
+
+**Buyer Track Order Activity/Swimlane Diagram - User Story 4: <br />**
+
+![User Story 4 Swimlane Diagram](https://github.com/user-attachments/assets/80d99c4d-deca-4072-b7ed-f5fc86cec35c)
+
+This diagram displays which systems/user classes have control during the steps of a buyer attempting to track their order and view their order history. The diagram differentiates between three user classes/systems: the web page, and the user database (which stores information about the user). 
+
+
 **Buyer Track Order State Diagram - User Story 4: <br />**
 ![User Story 4 State Diagram](https://github.com/user-attachments/assets/54273c32-c72f-4097-b282-9667ce916bf2)
 
