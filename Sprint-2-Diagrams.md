@@ -45,6 +45,11 @@ This Activity Functional Diagram represents the process of approving sellers and
 This diagram displays which systems/user classes have control during the steps of a buyer attempting to track their order and view their order history. The diagram differentiates between three user classes/systems: the web page, and the user database (which stores information about the user). 
 
 ## Sequence Diagrams <br />
+ 
+**Buyer Sequence Diagram - User Story 2: <br/>**
+![Sequence diagram](https://github.com/user-attachments/assets/d2b6c8fa-75e2-42d0-bd02-dbe382190284)
+
+This is a sequence diagram that illustrates the process of adding items to a cart in an e-commerce system. It shows interactions between the buyer, user interface, system, and database, detailing actions like checking inventory, updating the cart, and displaying the cart summary.
 
 **Buyer Sequence Diagram: <br/>**
 <img width="392" alt="UserStory3_Sequence_Diagram" src="https://github.com/user-attachments/assets/e1c24b3c-8d40-467d-a68f-a27bc1cc10c7" />
