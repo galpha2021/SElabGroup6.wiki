@@ -33,7 +33,7 @@ This diagram illistrates the scenerio described in User Story 3 (ID: US 3). User
 
 This diagram capture the actions that would occur in the case that a buyer wanted to check their order history. The diagram shows how a user must be logged in to view their previous orders. 
 
-**Admin Activity Functional Diagram: <br />**
+**Admin Activity Functional Diagram - User Story 8: <br />**
 ![Screenshot 2025-03-07 152922](https://github.com/user-attachments/assets/dfa9a629-3db3-4b0e-b579-a7f669e833e1)
 
 This Activity Functional Diagram represents the process of approving sellers and products by an admin. The admin logs into the system, receives a notification about a new seller or product request, reviews the application, and either approves or rejects it. If approved, the system notifies the seller and activates their account or product; otherwise, the system notifies the seller of the rejection.
@@ -53,7 +53,7 @@ This diagram displays which systems/user classes have control during the steps o
 
 This is a sequence diagram that illustrates the process of adding items to a cart in an e-commerce system. It shows interactions between the buyer, user interface, system, and database, detailing actions like checking inventory, updating the cart, and displaying the cart summary.
 
-**Buyer Sequence Diagram: <br/>**
+**Buyer Sequence Diagram - User Story 3: <br/>**
 <img width="392" alt="UserStory3_Sequence_Diagram" src="https://github.com/user-attachments/assets/e1c24b3c-8d40-467d-a68f-a27bc1cc10c7" />
 
 This diagram shows the process for Buyers to checkout on the E-commerece store. The diagram walks 2 theoredical scenerios, one where the Buyer does not have a saved shipping address or payment information. The other scenerio shows the process when the Buyer does have a valid Payment method and a shipping address saved.
@@ -63,7 +63,7 @@ This diagram shows the process for Buyers to checkout on the E-commerece store. 
 
 This diagram shows the both the different states the system is in and the transfer between states that occur when a buyer attempts to track their order or view their previous orders. 
 
-**Admin Sequence Diagram: <br />**
+**Admin Sequence Diagram - User Story 8: <br />**
 ![Screenshot 2025-03-07 161327](https://github.com/user-attachments/assets/9309ab26-ad09-41af-8186-87b317cb9bc1)
 
 This represents the approval process for sellers and product listings in User Story 8. It shows how the admin interacts with the system to review and either approve or reject seller registration applications and product listings, with the system notifying the seller of the decision at the end of each scenario.
