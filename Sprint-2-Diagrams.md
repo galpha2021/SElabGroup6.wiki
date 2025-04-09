@@ -16,7 +16,7 @@ This Use Case Diagram shows how a Seller manages products, inventory, transactio
 This use case diagram illustrates the admin's responsibilities within the system. The admin can manage users by approving, deleting, or updating their accounts, manage products by adding, updating, or deleting product listings, and manage transactions by approving accounts, payment orders, and updating order statuses.
 
 ## Class Diagrams <br />
-![image](https://github.com/user-attachments/assets/924e32e9-3185-455e-99d5-5badbd568e8f)
+![image](https://github.com/user-attachments/assets/03c578ba-cf20-4045-a5b8-beb3d3ec28e0)
 
 This diagram shows the classes that will be used in the E-commerce stroe. This shows what assets will be grouped together and the functions associated with them.
 
