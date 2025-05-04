@@ -17,3 +17,4 @@ We will document our meetings on this page. At least one meeting per week is req
 4/22/2025 - Lab was cancelled this week due to Easter. We did not meet. <br />
 4/29/2025 - We worked on implementing the cart functionality and. We met for 2 hours. <br />
 4/30/2025 - We worked to implement the admin webpage and the cart/checkout functionality. We also implemented a terms of service page. We met for 4 hours. <br />
+5/2/2025 - We worked to finalize sprint 4, add input validation, and Bootstrap the admin page. We met for 6 hours. <br />
